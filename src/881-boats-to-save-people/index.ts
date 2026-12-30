@@ -2,7 +2,7 @@ function numRescueBoats(people: number[], limit: number): number {
   // time complexity: O(n.log(n))
   // space complexity: O(1)
 
-  people.sort(); // O(n.log(n))
+  people.sort((a, b) => a - b); // O(n.log(n))
   console.log(`people's weight sorted: ${people}`);
 
   let light = 0;
